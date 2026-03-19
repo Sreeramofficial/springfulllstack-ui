@@ -13,35 +13,6 @@ function App() {
     description: "",
     status: "pending",
   });
-
-  // Mock data - replace with actual API call if needed
-  const mockTasks = [
-    {
-      id: 1,
-      name: "Design Homepage",
-      description: "Create homepage layout",
-      status: "completed",
-    },
-    {
-      id: 2,
-      name: "API Integration",
-      description: "Connect frontend to backend",
-      status: "in-progress",
-    },
-    {
-      id: 3,
-      name: "Database Setup",
-      description: "Setup PostgreSQL database",
-      status: "pending",
-    },
-    {
-      id: 4,
-      name: "Testing",
-      description: "Unit test coverage",
-      status: "pending",
-    },
-  ];
-
   const getStatusClass = (status) => {
     return `status-${status.toLowerCase().replace(/ /g, "-")}`;
   };
